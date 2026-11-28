@@ -1,1 +1,93 @@
+# Git Undo Cheatsheet
 
+Git provides different reset commands to undo mistakes and manage changes.
+
+## 1. Unwanted Edit – Hard Reset
+
+**Problem:** I made unwanted changes and want to discard them.
+
+**Command:**
+```bash
+git reset --hard HEAD
+```
+
+**What it does:**
+- Discards changes in tracked files that are not committed.
+- Restores files to the current commit.
+- Permanently removes the discarded uncommitted changes.
+
+**Example:**
+```bash
+git reset --hard HEAD
+```
+
+**Observation:** My unwanted changes were discarded, and the files returned to their last committed state.
+
+## 2. Wrongly Staged File – Mixed Reset
+
+**Problem:** I accidentally staged a file using `git add`.
+
+**Command:**
+```bash
+git reset HEAD
+```
+
+**What it does:**
+- Removes changes from the staging area.
+- Keeps the changes in the working directory.
+- Does not delete the modified file content.
+
+**Example:**
+```bash
+git reset HEAD
+```
+
+**Observation:** My files were unstaged, but the changes remained in the working directory.
+
+## 3. Wrong Commit – Soft Reset
+
+**Problem:** I accidentally created a commit and want to undo it without losing the changes.
+
+**Command:**
+```bash
+git reset --soft HEAD~1
+```
+
+**What it does:**
+- Removes the last commit from the current branch.
+- Keeps all changes in the staging area.
+- Allows me to modify or commit the changes again.
+
+**Example:**
+```bash
+git reset --soft HEAD~1
+```
+
+**Observation:** The last commit disappeared from Git history, but its changes remained staged.
+
+## 4. Reset Types Comparison
+
+| Reset Type | Command | Result |
+|---|---|---|
+| Soft Reset | `git reset --soft HEAD~1` | Removes last commit but keeps changes staged. |
+| Mixed Reset | `git reset HEAD~1` | Removes last commit and keeps changes unstaged. |
+| Hard Reset | `git reset --hard HEAD~1` | Removes last commit and discards its changes. |
+
+## 5. Important Git Commands
+
+| Command | Purpose |
+|---|---|
+| `git status` | Checks the current file status. |
+| `git log --oneline` | Displays commit history. |
+| `git add` | Adds files to staging area. |
+| `git commit` | Saves staged changes. |
+
+## Conclusion
+
+- Soft Reset → Keep changes staged.
+- Mixed Reset → Keep changes unstaged.
+- Hard Reset → Discard changes.
+
+These commands help undo mistakes and manage Git history effectively.
+
+**Warning:** Hard reset is destructive. Always check your changes before using it. Avoid rewriting shared commit history; use `git revert` when undoing a commit that has already been shared.
