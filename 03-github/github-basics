@@ -1,0 +1,15 @@
+What is Github?
+GitHub is a cloud-based platform used for hosting Git repositories and collaborating on projects. It helps developers maintain version history, track changes, and work together. Multiple developers or teams can work on different features simultaneously using branches and merge their changes into the main project.
+
+What is remote repository?
+A remote repository is a repository hosted on a remote server or cloud platform like GitHub. Developers push code from their local repository to the remote repository and pull changes from it to collaborate with other developers.
+
+What clone and push do?
+Git clone is a command used to create a local copy of an existing remote repository on our computer. It downloads the project files, commit history, and branches, and automatically establishes a connection with the remote repository for effective collaboration.
+
+Git push is a command used to upload committed changes from our local repository to the remote repository, such as GitHub, so that other developers can access the latest changes and collaborate.
+
+What is the difference between Git and Github?
+Git: Git is a distributed version control system used to track changes in source code and manage different versions of a project.
+
+GitHub: GitHub is a cloud-based platform used to host Git repositories and collaborate with other developers.
