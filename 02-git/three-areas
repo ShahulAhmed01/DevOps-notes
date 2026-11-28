@@ -1,0 +1,56 @@
+
+# Three Areas of Git
+
+Git has three important areas that help track and manage changes in a project.
+
+## 1. Working Directory
+- The working directory is where we create, edit, and delete files.
+- Changes made here are not automatically tracked in the staging area.
+- Example: Creating or modifying a README.md file.
+
+## 2. Staging Area
+- The staging area is where we prepare changes before committing them.
+- We use the `git add` command to move changes into the staging area.
+- Example: `git add README.md`
+
+## 3. Repository
+- The repository stores committed changes permanently in Git history.
+- We use the `git commit` command to save staged changes.
+- Example: `git commit -m "Add README"`
+
+## Git Three Areas Diagram
+
+```text
++---------------------+
+|   Working Directory |
+|                     |
+|  Create/Edit Files  |
++---------------------+
+           |
+           | git add
+           v
++---------------------+
+|    Staging Area     |
+|                     |
+|  Prepare Changes    |
++---------------------+
+           |
+           | git commit
+           v
++---------------------+
+|     Repository      |
+|                     |
+|   Save Commit       |
+|   History           |
++---------------------+
+```
+
+## Summary Table
+
+| Area | Purpose | Git Command |
+|---|---|---|
+| Working Directory | Create and modify files | - |
+| Staging Area | Prepare changes for commit | `git add` |
+| Repository | Store committed changes | `git commit` |
+
+**Conclusion:** Git follows the workflow Working Directory → Staging Area → Repository. This helps us control which changes are included in each commit.
