@@ -1,0 +1,50 @@
+Step 1: Create a remote repository
+- Logged in to GitHub.
+- Clicked on New Repository.
+- Entered the repository name git-practice.
+- Selected Public and clicked Create Repository.
+
+Step 2: Clone the remote repository
+
+Used the git clone command to copy the remote repository to my local system.
+git clone https://github.com/username/git-practice.git
+
+
+Step 3: Navigate into the repository
+cd git-practice
+
+
+Step 4: Create or modify files
+
+Created folders and README files and added content using Bash commands.
+mkdir 01-devops-theory
+touch 01-devops-theory/devops-basics.md
+
+
+Step 5: Check the changes
+
+Used git status to check modified and untracked files.
+git status
+
+
+Step 6: Stage the changes
+
+Used git add to move files into the staging area.
+git add .
+
+
+Step 7: Commit the changes
+
+Used git commit to save the staged changes in the local repository.
+git commit -m "Add devops theory notes"
+
+
+Step 8: Push changes to GitHub
+
+Used git push to upload committed changes to the remote repository.
+git push origin main
+
+
+Step 9: Verify on GitHub
+
+Opened my GitHub repository in the browser and verified that the newly created folders, files, and README content appeared correctly.
