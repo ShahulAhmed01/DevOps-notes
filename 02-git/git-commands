@@ -1,1 +1,24 @@
+# Git Commands
 
+Git is a distributed version control system used to track changes in source code and collaborate with developers.
+
+## Git Commands Reference
+
+| Command | What it does | Example | What I observed |
+|---|---|---|---|
+| `git config` | Configures Git username and email. | `git config --global user.name "Shahul"` | Git saved my username and email. |
+| `git init` | Initializes a new Git repository. | `git init` | A hidden `.git` folder was created. |
+| `git clone` | Copies an existing remote repository to my local system. | `git clone https://github.com/username/repo.git` | Repository files were downloaded. |
+| `git status` | Shows the current status of files. | `git status` | It showed modified, untracked, and staged files. |
+| `git add` | Adds changes to the staging area. | `git add README.md` | The file was added to the staging area. |
+| `git commit` | Saves staged changes in the repository. | `git commit -m "Initial commit"` | A new commit was created. |
+| `git log` | Displays commit history. | `git log --oneline` | I could see previous commits and their IDs. |
+| `git diff` | Shows changes that are not yet staged. | `git diff` | It displayed added and removed lines. |
+| `git restore` | Discards unstaged changes in a file. | `git restore README.md` | Unstaged changes in the file were discarded. |
+| `git reset` | Removes files from the staging area or moves the current branch pointer. | `git reset README.md` | The file was unstaged without deleting its changes. |
+| `git remote -v` | Displays configured remote repository URLs. | `git remote -v` | It displayed my GitHub remote URL. |
+| `git push` | Uploads local commits to a remote repository. | `git push origin main` | My local commits were uploaded to GitHub. |
+
+## Summary
+
+I practised the basic Git commands required to initialize repositories, track changes, create commits, manage remote repositories, and push code to GitHub.
